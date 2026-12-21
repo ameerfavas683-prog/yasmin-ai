@@ -82,7 +82,7 @@ val Red = Color(0xFFFF1744)
         item { Column { Text(g, fontSize = 28.sp); Text(now, color = Color.Gray) } }
         item { GlassCard {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("Wake word \"Yasmin\" (only while the app is open)", Modifier.weight(1f)); Switch(b.wake, { b.setWake(it) }) }
+                Text("Wake word \"Yasmin\" (only while the app is open)", Modifier.weight(1f)); Switch(b.wake, { b.toggleWake(it) }) }
             Text("Notes: ${b.notes.size}   ·   Reminders: ${b.rems.size}", color = Color.Gray)
         } }
         item { Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

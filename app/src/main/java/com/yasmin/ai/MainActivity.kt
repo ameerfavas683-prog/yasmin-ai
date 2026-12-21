@@ -125,7 +125,7 @@ class Brain(val ctx: Context) {
     }
 
     // Wake word: works only while the app is open (Android blocks background microphone access).
-    fun setWake(on: Boolean) {
+    fun toggleWake(on: Boolean) {
         if (on && !hasMic()) { micRequest++; return }
         wake = on
         if (on) wakeLoop() else voice.cancel()
