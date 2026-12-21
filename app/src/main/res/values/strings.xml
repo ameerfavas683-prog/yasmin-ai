@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Yasmin AI</string>
+    <string name="a11y_desc">Lets Yasmin tap, scroll, type and navigate only when you give a voice or text command.</string>
+</resources>
